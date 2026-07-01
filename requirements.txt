@@ -1,0 +1,25 @@
+# Core Data Science Libraries
+
+numpy
+pandas
+scikit-learn
+
+# Visualization
+
+matplotlib
+seaborn
+
+# Jupyter
+
+jupyter
+notebook
+
+# Utilities
+
+python-dotenv
+pyyaml
+joblib
+
+# Testing
+
+pytest
